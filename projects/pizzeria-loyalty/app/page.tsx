@@ -5,7 +5,8 @@ import QRCode from "qrcode";
 import { ArrowRight, ChevronRight, Gift, ShoppingBag, Heart, Leaf, Pizza, ScanLine, Star, User, UserPlus } from "lucide-react";
 import { getCurrentUser } from "@/lib/auth";
 import { getSettings, plural, stampCols } from "@/lib/settings";
-import { announceStartedPromotions, getActiveOffers } from "@/lib/loyalty";
+import { announceStartedPromotions } from "@/lib/loyalty";
+import { getLiveOffers } from "@/lib/promotions";
 import { channelLabel, promoBenefit } from "@/lib/program";
 import { after } from "next/server";
 
@@ -14,7 +15,7 @@ export default async function Home() {
   if (user) redirect(user.role === "customer" ? "/carte" : "/admin");
 
   after(() => announceStartedPromotions().catch(() => {}));
-  const [s, h, promos] = await Promise.all([getSettings(), headers(), getActiveOffers().catch(() => [])]);
+  const [s, h, promos] = await Promise.all([getSettings(), headers(), getLiveOffers(null).catch(() => [])]);
   const host = h.get("x-forwarded-host") ?? h.get("host") ?? "localhost:3000";
   const proto = h.get("x-forwarded-proto") ?? (host.startsWith("localhost") ? "http" : "https");
   const qr = await QRCode.toDataURL(`${proto}://${host}/inscription?src=web`, { margin: 0, width: 280, errorCorrectionLevel: "M" });

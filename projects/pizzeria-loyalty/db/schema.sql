@@ -171,3 +171,23 @@ alter table promotions add column if not exists buy_qty integer not null default
 alter table promotions add column if not exists get_qty integer not null default 1;
 alter table promotions add column if not exists item text not null default 'pizza';
 alter table promotions add column if not exists conditions text;
+
+-- ─── v7 : promotions avec les mêmes options que les codes promo (pour tous les clients, sans code) ───
+-- jours de la semaine, plage horaire quotidienne, commande minimum, 1 utilisation par client, maximum total.
+alter table promotions add column if not exists min_amount numeric(8, 2) not null default 0;
+alter table promotions add column if not exists valid_days integer[];
+alter table promotions add column if not exists daily_start time;
+alter table promotions add column if not exists daily_end time;
+alter table promotions add column if not exists once_per_customer boolean not null default false;
+alter table promotions add column if not exists max_uses integer;
+alter table promotions add column if not exists uses integer not null default 0;
+alter table promotions add column if not exists details text;  -- promo personnalisée : texte écrit par l'admin
+create table if not exists promotion_redemptions (
+  id           serial primary key,
+  promotion_id integer not null references promotions(id) on delete cascade,
+  customer_id  integer references customers(id) on delete set null,
+  staff_id     integer references customers(id) on delete set null,
+  once_key     text unique,
+  created_at   timestamptz not null default now()
+);
+create index if not exists promotion_redemptions_customer_idx on promotion_redemptions (customer_id);

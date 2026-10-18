@@ -9,7 +9,8 @@ import { ReferralShare } from "@/components/ReferralShare";
 import { ProfileForm } from "@/components/ProfileForm";
 import { requireUser } from "@/lib/auth";
 import { sql } from "@/lib/db";
-import { announceStartedPromotions, getActiveOffers, getActivePromotion } from "@/lib/loyalty";
+import { announceStartedPromotions, getActivePromotion } from "@/lib/loyalty";
+import { getLiveOffers } from "@/lib/promotions";
 import { PromoOffers } from "@/components/PromoOffers";
 import { after } from "next/server";
 import { getCustomerOffers } from "@/lib/coupons";
@@ -39,7 +40,7 @@ export default async function CardPage({ searchParams }: { searchParams: Promise
   const [s, promo, promoOffers, offers, history] = await Promise.all([
     getSettings(),
     getActivePromotion(),
-    getActiveOffers(),
+    getLiveOffers(user.id),
     getCustomerOffers(user.id),
     sql<Tx>`
       select id, type, stamps, note, created_at from transactions

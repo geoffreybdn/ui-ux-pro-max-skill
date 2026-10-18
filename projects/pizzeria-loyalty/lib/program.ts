@@ -125,9 +125,11 @@ export function couponConditions(c: Pick<Coupon, "min_amount" | "valid_days" | "
   return parts.join(" · ");
 }
 
+const hm = (t: string) => t.slice(0, 5).replace(":", "h");
+
 // ─── Promotions (tampons multipliés ou offre, sur place et/ou en livraison) ───
 
-export type PromoKind = "stamps" | Exclude<CouponKind, "stamps">;
+export type PromoKind = "stamps" | "bonus" | Exclude<CouponKind, "stamps">;
 export type PromoChannel = "all" | "onsite" | "delivery";
 
 export const PROMO_KINDS: { value: PromoKind; label: string }[] = [
@@ -135,7 +137,8 @@ export const PROMO_KINDS: { value: PromoKind; label: string }[] = [
   { value: "percent", label: "Réduction en %" },
   { value: "amount", label: "Réduction en €" },
   { value: "free_item", label: "Produit offert" },
-  { value: "custom", label: "Offre libre (texte)" },
+  { value: "bonus", label: "Tampons bonus offerts" },
+  { value: "custom", label: "✍️ Promo personnalisée (vous écrivez l'offre)" },
   { value: "stamps", label: "Tampons multipliés (x2, x3)" },
 ];
 
@@ -145,12 +148,14 @@ export const PROMO_CHANNELS: { value: PromoChannel; label: string; short: string
   { value: "delivery", label: "En livraison uniquement (commande en ligne)", short: "Livraison uniquement" },
 ];
 
-type PromoLike = { kind: PromoKind; value: number | string; buy_qty: number; get_qty: number; item: string; title: string; multiplier: number | string };
+type PromoLike = { kind: PromoKind; value: number | string; buy_qty: number; get_qty: number; item: string; title: string; multiplier: number | string; details?: string | null };
 
 /** Avantage de la promo en clair (ex. « 1 pizza achetée = 1 pizza offerte », « Tampons x2 »). */
 export function promoBenefit(p: PromoLike) {
   if (p.kind === "stamps") return `Tampons x${Number(p.multiplier)} sur vos achats`;
-  return couponBenefit({ ...p, value: Number(p.value) });
+  if (p.kind === "custom") return p.details?.trim() || p.title;
+  if (p.kind === "bonus") return `+${plural(Number(p.value), "tampon")} offert${Number(p.value) > 1 ? "s" : ""} sur votre carte`;
+  return couponBenefit({ ...p, kind: p.kind as CouponKind, value: Number(p.value) });
 }
 
 export function channelLabel(c: PromoChannel) {
@@ -158,8 +163,45 @@ export function channelLabel(c: PromoChannel) {
 }
 
 /** Texte par défaut de la notification de lancement. */
-export function promoNotificationBody(p: PromoLike & { channel: PromoChannel; ends_at: string | Date }) {
+export function promoNotificationBody(
+  p: PromoLike & { channel: PromoChannel; ends_at: string | Date; valid_days?: number[] | null; daily_start?: string | null; daily_end?: string | null }
+) {
   const until = new Date(p.ends_at).toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long", timeZone: "Europe/Paris" });
   const where = p.kind === "stamps" ? "" : p.channel === "onsite" ? " sur place uniquement" : p.channel === "delivery" ? " en livraison uniquement" : " sur place et en livraison";
-  return `${promoBenefit(p)}${where}, jusqu'au ${until} !`;
+  const when = [
+    p.valid_days?.length && p.valid_days.length < 7 ? `le ${p.valid_days.map((d) => WEEKDAYS[d - 1]).join(", ")}` : "",
+    p.daily_start && p.daily_end ? `de ${hm(p.daily_start)} à ${hm(p.daily_end)}` : "",
+  ].filter(Boolean).join(" ");
+  return `${promoBenefit(p)}${where}${when ? ` ${when}` : ""}, jusqu'au ${until} !`;
+}
+
+
+type PromoRules = { min_amount: number | string; valid_days: number[] | null; daily_start: string | null; daily_end: string | null; once_per_customer: boolean; max_uses: number | null; conditions: string | null };
+
+/** Conditions lisibles d'une promo (jours, horaires, minimum, limite par client…). */
+export function promoConditions(p: PromoRules) {
+  const parts: string[] = [];
+  if (p.valid_days?.length && p.valid_days.length < 7) parts.push(`le ${p.valid_days.map((d) => WEEKDAYS[d - 1]).join(", ")}`);
+  if (p.daily_start && p.daily_end) parts.push(`de ${hm(p.daily_start)} à ${hm(p.daily_end)}`);
+  if (Number(p.min_amount) > 0) parts.push(`dès ${formatEuros(Number(p.min_amount) * 100)} de commande`);
+  if (p.once_per_customer) parts.push("1 fois par client");
+  if (p.max_uses) parts.push(`dans la limite de ${p.max_uses} utilisations`);
+  if (p.conditions) parts.push(p.conditions);
+  return parts.join(" · ");
+}
+
+/** La promo s'applique-t-elle à cet instant (jour de la semaine + plage horaire, heure de Paris) ? */
+export function promoOpenNow(p: Pick<PromoRules, "valid_days" | "daily_start" | "daily_end">, now = new Date()) {
+  const parts = Object.fromEntries(
+    new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Paris", weekday: "short", hour: "2-digit", minute: "2-digit", hour12: false })
+      .formatToParts(now).map((x) => [x.type, x.value])
+  );
+  const day = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"].indexOf(parts.weekday) + 1;
+  if (p.valid_days?.length && !p.valid_days.includes(day)) return false;
+  if (p.daily_start && p.daily_end) {
+    const cur = `${parts.hour === "24" ? "00" : parts.hour}:${parts.minute}`;
+    const a = p.daily_start.slice(0, 5), b = p.daily_end.slice(0, 5);
+    return a <= b ? cur >= a && cur < b : cur >= a || cur < b; // plage qui passe minuit (ex. 22h → 2h)
+  }
+  return true;
 }

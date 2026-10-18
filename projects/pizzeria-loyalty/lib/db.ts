@@ -48,6 +48,13 @@ export type Promotion = {
   get_qty: number;
   item: string;
   conditions: string | null;
+  min_amount: string;
+  valid_days: number[] | null;
+  daily_start: string | null;
+  daily_end: string | null;
+  once_per_customer: boolean;
+  max_uses: number | null;
+  uses: number;
   starts_at: string;
   ends_at: string;
   active: boolean;

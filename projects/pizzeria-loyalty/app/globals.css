@@ -736,3 +736,11 @@ body:has(> .landing) { background: #f6efe3; }
 .l-promo-strip { display: flex; flex-direction: column; gap: 8px; max-width: 420px; margin-bottom: 22px; }
 .l-promo { display: flex; gap: 10px; align-items: center; padding: 10px 14px; border-radius: 14px; background: rgb(255 255 255 / 12%); border: 1px solid rgb(255 255 255 / 25%); color: #fff; backdrop-filter: blur(4px); }
 .l-promo b { display: block; }
+.promo-offer.is-used { opacity: .6; }
+.promo-days { display: flex; flex-wrap: wrap; gap: 6px; }
+.promo-day { display: inline-flex !important; flex-direction: row !important; align-items: center; gap: 4px; padding: 6px 10px; border: 1.5px solid var(--border); border-radius: 999px; cursor: pointer; font-weight: 600; font-size: .9rem; }
+.promo-day.is-on { border-color: var(--primary); background: #fff1f1; }
+.promo-day input { width: auto; margin: 0; accent-color: var(--primary); }
+.promo-apply { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 10px 12px; border: 1.5px solid #fdba74; border-radius: 12px; background: #fff7ed; }
+.promo-rules { border: 1px solid var(--border); border-radius: 14px; padding: 12px 14px; }
+.promo-rules summary { cursor: pointer; }

@@ -30,16 +30,6 @@ export async function getActivePromotion(): Promise<Promotion | null> {
   return promo ?? null;
 }
 
-/** Promos d'offres en cours (1 achetée = 1 offerte, remises…), éventuellement filtrées par canal. */
-export async function getActiveOffers(channel?: "onsite" | "delivery"): Promise<Promotion[]> {
-  await ensurePromoSchema();
-  return sql<Promotion>`
-    select * from promotions
-    where active and kind <> 'stamps' and starts_at <= now() and ends_at > now()
-      and (${channel ?? null}::text is null or channel in ('all', ${channel ?? "all"}))
-    order by ends_at asc`;
-}
-
 /** Notifications « récompense proche » / « carte complète » après un gain de tampons. */
 async function notifyProgress(customerId: number, name: string, before: number, after: number) {
   const s = await getSettings();
