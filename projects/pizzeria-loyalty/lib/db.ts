@@ -55,6 +55,7 @@ export type Promotion = {
   once_per_customer: boolean;
   max_uses: number | null;
   uses: number;
+  details: string | null;
   starts_at: string;
   ends_at: string;
   active: boolean;
