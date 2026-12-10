@@ -1,6 +1,6 @@
 /* ==========================================================
    Laure Garboulin — Comportementaliste équin
-   Palette : forêt / sable / cognac — typographie Lora + Raleway
+   Palette : crème / sable / brun / caramel — typographie Lora + Raleway
    ========================================================== */
 
 :root {
@@ -496,3 +496,54 @@ figure { margin: 0; }
 .prose figure { margin: 2rem 0; }
 .prose figure img { border-radius: var(--radius-lg); width: 100%; }
 .prose figcaption { font-size: .9rem; color: var(--muted); margin-top: .6rem; text-align: center; }
+
+/* ==========================================================
+   Thème crème (v3) : fonds crème / sable, texte brun, accent caramel
+   ========================================================== */
+:root {
+  --forest: #6b4f3a;        /* brun taupe (icônes, coches) */
+  --forest-dark: #3b2c22;   /* brun espresso (titres) */
+  --forest-soft: #efe4d3;   /* crème soutenu */
+  --sand: #f4ecdf;
+  --cream: #fbf7ef;
+  --cognac: #9a5b2c;
+  --cognac-dark: #7a4520;
+  --text: #3b2c22;
+  --muted: #6e5f52;
+  --border: #e6d9c4;
+  --shadow: 0 12px 32px -14px rgba(59, 44, 34, 0.22);
+}
+.site-header { background: rgba(251, 247, 239, .94); }
+
+.hero, .page-hero {
+  background: radial-gradient(circle at 85% 10%, #f1e3cc 0%, var(--cream) 62%);
+  color: var(--text);
+  border-bottom: 1px solid var(--border);
+}
+.hero h1, .page-hero h1 { color: var(--forest-dark); }
+.hero .eyebrow, .page-hero .eyebrow { color: var(--cognac); }
+.hero p.lead, .page-hero .lead { color: var(--muted); }
+.hero-trust { color: var(--text); }
+.hero-trust svg { color: var(--cognac); }
+.hero .btn-ghost, .page-hero .btn-ghost { color: var(--forest-dark); border-color: var(--forest-dark); }
+.hero .btn-ghost:hover, .page-hero .btn-ghost:hover { background: var(--forest-dark); color: var(--cream); }
+.hero-photo { box-shadow: 0 30px 60px -25px rgba(59, 44, 34, .45); }
+.hero-photo::after { box-shadow: inset 0 0 0 1px rgba(59, 44, 34, .08); }
+.breadcrumb a { color: var(--muted); }
+
+.bg-forest { background: var(--forest-soft); color: var(--text); }
+.bg-forest h2, .bg-forest h3 { color: var(--forest-dark); }
+.bg-forest .eyebrow { color: var(--cognac); }
+.step { background: var(--cream); border: 1px solid var(--border); }
+.step::before { color: var(--cognac); }
+.step p { color: var(--muted); }
+
+.urgent-band { background: #f1e3cc; color: var(--text); border-bottom: 1px solid var(--border); }
+.urgent-band .btn { background: var(--cognac); color: var(--white); }
+.urgent-band .btn:hover { background: var(--cognac-dark); color: var(--white); }
+
+.site-footer { background: var(--forest-soft); color: var(--muted); border-top: 1px solid var(--border); }
+.site-footer h3 { color: var(--forest-dark); }
+.site-footer a { color: var(--text); }
+.site-footer a:hover { color: var(--cognac); }
+.footer-bottom { border-top-color: rgba(59, 44, 34, .12); }
