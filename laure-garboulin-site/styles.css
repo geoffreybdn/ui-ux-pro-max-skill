@@ -547,3 +547,6 @@ figure { margin: 0; }
 .site-footer a { color: var(--text); }
 .site-footer a:hover { color: var(--cognac); }
 .footer-bottom { border-top-color: rgba(59, 44, 34, .12); }
+.situations { display: grid; grid-template-columns: 1fr 1fr; gap: 0 3rem; max-width: 960px; margin-inline: auto; }
+.situations .checklist { margin: 0; }
+@media (max-width: 760px) { .situations { grid-template-columns: 1fr; } }
