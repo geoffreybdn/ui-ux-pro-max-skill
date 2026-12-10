@@ -16,7 +16,7 @@ Site statique (HTML/CSS/JS, sans dépendance) optimisé pour le référencement 
 - 4 photos optimisées en WebP dans `images/` + images de partage `og-image.jpg` / `og-chargement.jpg`
 
 ## Reste à compléter
-1. **Domaine** : `https://www.laure-garboulin.fr` est supposé (canonical, Open Graph, JSON-LD, sitemap, robots)
+1. **Domaine** : `lauregarboulin.fr` (adresse principale `https://www.lauregarboulin.fr`). Chez l’hébergeur : HTTPS activé + redirection de `lauregarboulin.fr` vers `www.lauregarboulin.fr`
 2. **Tarifs** du bilan et de l'embarquement (affichés « Sur devis » pour l'instant)
 3. **Formulaire** : remplacer `VOTRE_ID` par un identifiant Formspree (ou supprimer le formulaire)
 4. **Parcours / formations** de Laure (section À propos) et un **portrait** d'elle

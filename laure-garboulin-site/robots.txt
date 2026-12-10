@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.laure-garboulin.fr/sitemap.xml
+Sitemap: https://www.lauregarboulin.fr/sitemap.xml
