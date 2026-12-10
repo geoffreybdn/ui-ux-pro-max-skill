@@ -8,19 +8,20 @@ Site statique (HTML/CSS/JS, sans dépendance) optimisé pour le référencement 
 - `mentions-legales.html` – mentions légales + RGPD (noindex)
 - `styles.css`, `main.js`, `favicon.svg`, `robots.txt`, `sitemap.xml`
 
-## À personnaliser avant la mise en ligne (rechercher « [ » dans les fichiers)
-1. **Zone** : `[Ville]`, `[Département]`, `[Code postal]`, `[Région]`, villes voisines, rayon `[XX] km`
-2. **Contact** : téléphone `06 00 00 00 00` / `+33600000000`, e-mail `contact@laure-garboulin.fr`
-3. **Domaine** : `https://www.laure-garboulin.fr` (canonical, Open Graph, JSON-LD, sitemap, robots)
-4. **Tarifs** : `[XX] €`, nombre de séances, frais de déplacement
-5. **Parcours** : formations, certifications, expérience (section À propos)
-6. **Formulaire** : remplacer `VOTRE_ID` par un identifiant Formspree (ou autre service)
-7. **Photos** (format WebP) dans `images/` :
-   - `hero-cheval-van.webp` (1920×1080) – fond du bandeau d'accueil
-   - `laure-chargement.webp` et `laure-garboulin-portrait.webp` (800×1000)
-   - `og-image.jpg` et `og-chargement.jpg` (1200×630) – partage réseaux sociaux
-8. **Mentions légales** : statut, SIRET, adresse, hébergeur
-9. Liens Facebook / Instagram dans le pied de page
+## Déjà intégré
+- Tourves (83170), Var · 06 31 71 91 53 · Instagram @laurecomportementaliste · « Chuchoteuse »
+- Embarquement difficile, dans l'urgence ou non (bandeau urgence + FAQ dédiée)
+- Accompagnement à distance par téléphone : 25 € l'appel, vidéo indispensable, parcours en 6 étapes
+- 4 photos optimisées en WebP dans `images/` + images de partage `og-image.jpg` / `og-chargement.jpg`
+
+## Reste à compléter
+1. **Domaine** : `https://www.laure-garboulin.fr` est supposé (canonical, Open Graph, JSON-LD, sitemap, robots)
+2. **Tarifs** du bilan et de l'embarquement (affichés « Sur devis » pour l'instant)
+3. **Formulaire** : remplacer `VOTRE_ID` par un identifiant Formspree (ou supprimer le formulaire)
+4. **Parcours / formations** de Laure (section À propos) et un **portrait** d'elle
+5. **Logo** en fichier haute définition (PNG/SVG) pour remplacer le monogramme « LG »
+6. **Mentions légales** : statut, SIRET, hébergeur
+7. Vérifier que les photos utilisées appartiennent à Laure ou sont libres de droits
 
 ## SEO déjà en place
 - Titres < 60 car., descriptions < 155 car., un seul H1 par page, balisage sémantique
