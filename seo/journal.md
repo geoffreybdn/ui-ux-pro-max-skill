@@ -2,6 +2,12 @@
 
 Une entrée par jour, la plus récente en haut : date, ce qui a été analysé, ce qui a été modifié, idées pour la suite.
 
+## 2026-12-15 – Nouvelle direction artistique
+- Site refait selon la maquette fournie par le client : style éditorial, Playfair Display + DM Sans, vert forêt / sauge sur fond crème papier.
+- Textes repris : « Et si l'on prenait le temps de s'écouter ? », Écouter · Comprendre · Accompagner, citation sur la confiance, prestations (bilan, accompagnement du binôme, approche sensible).
+- Zone élargie : Var (83) + Bouches-du-Rhône (13). E-mail contact@lauregarboulin.fr (à confirmer).
+- À respecter désormais : garder ce style et ce ton pour toute nouvelle page.
+
 ## 2026-12-14 – Premier passage de l'agent
 - Mots-clés analysés : « comportementaliste équin Var », « comportementaliste cheval Brignoles / Tourves », « chuchoteuse cheval Var », « cheval refuse de monter dans le van ».
 - Constats : aucun comportementaliste équin du Var bien positionné (surtout annuaires, centres équestres, guides nationaux). Le site n'est pas encore indexé.

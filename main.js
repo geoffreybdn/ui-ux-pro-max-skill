@@ -35,3 +35,21 @@
   }, { rootMargin: '0px 0px -8% 0px' });
   items.forEach(function (el) { io.observe(el); });
 })();
+
+// Formulaire de contact : prépare un e-mail prérempli (aucune donnée stockée sur le site)
+(function () {
+  var form = document.getElementById('contactForm');
+  if (!form) return;
+  form.addEventListener('submit', function (event) {
+    event.preventDefault();
+    var d = new FormData(form);
+    var subject = encodeURIComponent('Demande de contact — ' + d.get('subject'));
+    var body = encodeURIComponent(
+      'Bonjour Laure,\n\nJe m\'appelle ' + d.get('name') + '.\n' +
+      'Téléphone : ' + d.get('phone') + '\n' +
+      (d.get('email') ? 'E-mail : ' + d.get('email') + '\n' : '') +
+      'Sujet : ' + d.get('subject') + '\n\n' + d.get('message') + '\n\nBien cordialement,'
+    );
+    window.location.href = 'mailto:contact@lauregarboulin.fr?subject=' + subject + '&body=' + body;
+  });
+})();
