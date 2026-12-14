@@ -10,24 +10,37 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&family=Raleway:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="index.html">
+    <div class="header-inner">
+      <a class="brand" href="/" aria-label="Laure Garboulin, comportementaliste équin – accueil">
+        <span class="brand-mark" aria-hidden="true">LG</span>
         <span class="brand-text">
           <span class="brand-name">Laure Garboulin</span>
-          <span class="brand-role">Comportementaliste équin</span>
+          <span class="brand-role">Comportementaliste &amp; chuchoteuse équin</span>
         </span>
       </a>
-      <a class="btn btn-outline" href="index.html">← Retour au site</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <nav class="nav" id="menu" aria-label="Navigation principale">
+        <ul>
+          <li><a href="index.html#approche">Mon approche</a></li>
+          <li><a href="index.html#prestations">Prestations</a></li>
+          <li><a href="chargement-difficile-van-cheval.html">Embarquement</a></li>
+          <li><a href="index.html#distance">À distance</a></li>
+          <li><a href="index.html#zone">Zone d'intervention</a></li>
+          <li><a class="nav-cta" href="index.html#contact">Me contacter</a></li>
+        </ul>
+      </nav>
     </div>
   </header>
   <main>
-    <section>
-      <div class="container prose">
+    <section class="section">
+      <div class="prose">
         <h1>Mentions légales</h1>
         <h2>Éditrice du site</h2>
         <p>
@@ -59,5 +72,37 @@
       </div>
     </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">LG</span><span class="brand-text"><span class="brand-name">Laure Garboulin</span><span class="brand-role">Comportementaliste &amp; chuchoteuse équin</span></span></a>
+        <p style="margin-top:1rem">Comportementaliste équin à Tourves (83170). Accompagnement du cheval et de son humain dans le Var, les Bouches-du-Rhône et à distance.</p>
+      </div>
+      <div>
+        <h3>Accompagnements</h3>
+        <ul>
+          <li><a href="index.html#prestations">Bilan &amp; accompagnement</a></li>
+          <li><a href="chargement-difficile-van-cheval.html">Embarquement difficile</a></li>
+          <li><a href="index.html#distance">À distance</a></li>
+          <li><a href="index.html#faq">Questions fréquentes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="tel:+33631719153">06 31 71 91 53</a></li>
+          <li>197 Montée Vauregrille, 83170 Tourves</li>
+          <li>Tous les jours 9 h – 20 h</li>
+          <li><a href="https://www.instagram.com/laurecomportementaliste/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/search/top?q=Laure%20Garboulin" rel="noopener" target="_blank">Facebook</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> Laure Garboulin · Tourves (83)</span>
+      <span><a href="mentions-legales.html">Mentions légales</a> · <a href="index.html#accueil">Retour en haut ↑</a></span>
+    </div>
+  </footer>
+  <script src="main.js" defer></script>
 </body>
 </html>
