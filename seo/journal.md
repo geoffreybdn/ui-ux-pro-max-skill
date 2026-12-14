@@ -18,3 +18,7 @@ Une entrée par jour, la plus récente en haut : date, ce qui a été analysé, 
 - Site en ligne sur Vercel (laure-garboulin.vercel.app), domaine cible www.lauregarboulin.fr.
 - Pages : accueil, page pilier embarquement, mentions légales.
 - Liste de mots-clés initiale créée dans `seo/mots-cles.md`.
+
+## 2026-12-14 – Nouvelle charte graphique
+- Charte client appliquée à toutes les pages : palette crème / beige / terracotta / brun chocolat, Cormorant Garamond + DM Sans, boutons légèrement arrondis, filets fins, ombres douces.
+- Aucun changement de contenu, de balisage SEO ni de structure.

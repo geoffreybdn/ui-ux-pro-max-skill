@@ -24,4 +24,4 @@ Fichier tenu à jour par l'agent SEO quotidien. Priorité : 1 = le plus importan
 - Laure est comportementaliste équin pour TOUS les problèmes de comportement, pas seulement l'embarquement.
 - Tourves (83170), 197 Montée Vauregrille, 06 31 71 91 53, tous les jours 9 h – 20 h.
 - Accompagnement à distance : 25 € l'appel, vidéo indispensable.
-- Direction artistique (maquette client, 15/12) : style éditorial, Playfair Display + DM Sans, vert forêt #26372d / sauge #87947e sur crème papier #fbfaf6 / #f4f1e9. Zone : Var (83) et Bouches-du-Rhône (13). Ne jamais inventer d'avis, de diplômes, de chiffres ou de tarifs.
+- Direction artistique (charte client, à respecter strictement) : crème #F6F0E7 (fonds), beige #E8DED0 (sections secondaires), terracotta clair #C58B70 (survols, filets), terracotta profond #A65F45 (boutons, accents), brun chocolat #594438 (titres et textes), blanc #FFFFFF. Typo : Cormorant Garamond (logo, titres, citations) + DM Sans (texte, navigation, boutons). Pas de vert, violet, bleu ni couleurs flashy. Zone : Var (83) et Bouches-du-Rhône (13). Ne jamais inventer d'avis, de diplômes, de chiffres ou de tarifs.
