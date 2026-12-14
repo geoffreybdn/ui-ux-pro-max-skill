@@ -9,7 +9,7 @@ Fichier tenu à jour par l'agent SEO quotidien. Priorité : 1 = le plus importan
 | 1 | comportementaliste cheval Var | / | à renforcer |
 | 1 | cheval refuse de monter dans le van | /chargement-difficile-van-cheval.html | en place |
 | 1 | embarquement cheval difficile | /chargement-difficile-van-cheval.html | en place |
-| 2 | chuchoteuse cheval Var | / | à renforcer |
+| 2 | chuchoteuse cheval Var | / (FAQ) | renforcé 2026-12-14 |
 | 2 | comportementaliste équin Brignoles | / (zone) | à créer (page locale ?) |
 | 2 | comportementaliste équin Saint-Maximin-la-Sainte-Baume | / (zone) | à créer |
 | 2 | comportementaliste équin Aix-en-Provence / Bouches-du-Rhône | – | à étudier |
