@@ -22,3 +22,7 @@ Une entrée par jour, la plus récente en haut : date, ce qui a été analysé, 
 ## 2026-12-14 – Nouvelle charte graphique
 - Charte client appliquée à toutes les pages : palette crème / beige / terracotta / brun chocolat, Cormorant Garamond + DM Sans, boutons légèrement arrondis, filets fins, ombres douces.
 - Aucun changement de contenu, de balisage SEO ni de structure.
+
+## 2026-12-15 – Carnet photo et logo
+- Nouvelle section « Le carnet de Laure » (#en-images) : 7 doubles pages qui tournent en 3D, avec 6 photos de terrain (texte alternatif descriptif, chargement différé, lisible sans JavaScript).
+- Logo client (deux têtes de cheval en traits géométriques) intégré : en-tête, pied de page, favicon, apple-touch-icon, `logo` du JSON-LD ; portrait de Laure en `image` du schéma Person.

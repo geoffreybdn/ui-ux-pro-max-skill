@@ -26,7 +26,9 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
 
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-48.png" sizes="48x48" type="image/png">
+  <link rel="icon" href="favicon-192.png" sizes="192x192" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="preload" as="image" href="images/cheval-gris-coucher-soleil.webp">
 
   <!-- Polices : préconnexion pour la performance (Core Web Vitals) -->
@@ -43,6 +45,7 @@
       {
         "@type": "ProfessionalService",
         "@id": "https://www.lauregarboulin.fr/#business",
+        "logo": "https://www.lauregarboulin.fr/images/logo-laure-garboulin.png",
         "name": "Laure Garboulin – Comportementaliste équin",
         "alternateName": "Laure Garboulin Chuchoteuse",
         "description": "Comportementaliste équin (chuchoteuse) à Tourves (Var). Accompagnement du cheval et de son humain dans le respect du rythme, des émotions et de l'apprentissage de l'animal : relation, peurs, manipulations et comportements difficiles, aide à l'embarquement en van et camion (y compris en urgence). À domicile et à distance par téléphone.",
@@ -109,6 +112,7 @@
         "@id": "https://www.lauregarboulin.fr/#laure",
         "name": "Laure Garboulin",
         "jobTitle": "Comportementaliste équin",
+        "image": "https://www.lauregarboulin.fr/images/laure-garboulin-portrait-cheval.webp",
         "worksFor": { "@id": "https://www.lauregarboulin.fr/#business" },
         "sameAs": ["https://www.instagram.com/laurecomportementaliste/"]
       },
@@ -170,7 +174,7 @@
   <header class="site-header">
     <div class="header-inner">
       <a class="brand" href="/" aria-label="Laure Garboulin, comportementaliste équin – accueil">
-        <span class="brand-mark" aria-hidden="true">LG</span>
+        <span class="brand-mark" aria-hidden="true"><img src="images/logo-mark.webp" alt="" width="96" height="96"></span>
         <span class="brand-text">
           <span class="brand-name">Laure Garboulin</span>
           <span class="brand-role">Comportementaliste &amp; chuchoteuse équin</span>
@@ -297,6 +301,58 @@
       <div class="quote-mark" aria-hidden="true">“</div>
       <blockquote>La confiance ne se demande pas.<br>Elle se construit, un instant après l'autre.</blockquote>
       <span>ÉCOUTER AVANT D'AGIR</span>
+    </section>
+
+    <!-- ============ CARNET PHOTO (pages qui tournent) ============ -->
+    <section class="carnet-section" id="en-images" aria-labelledby="carnet-title">
+      <div class="section-head center">
+        <div class="section-kicker">Sur le terrain</div>
+        <h2 id="carnet-title">Le carnet <em>de Laure.</em></h2>
+        <p>Quelques pages de mon quotidien avec les chevaux et leurs humains. Faites glisser, ou utilisez les flèches.</p>
+      </div>
+      <div class="carnet" data-carnet tabindex="0" role="region" aria-roledescription="carrousel" aria-label="Carnet photo de Laure Garboulin">
+        <div class="carnet-stage">
+          <div class="carnet-floor" aria-hidden="true"></div>
+          <div class="carnet-view">
+            <div class="carnet-scene">
+              <div class="carnet-item" role="group" aria-roledescription="double page" aria-label="Laure Garboulin">
+                <div class="carnet-page" data-side="l"><img src="images/laure-garboulin-portrait-cheval.webp" alt="Laure Garboulin, comportementaliste équin, avec un cheval noir au box" width="680" height="914" loading="lazy" decoding="async" style="object-position:50% 45%"></div>
+                <div class="carnet-page" data-side="r"><div class="carnet-paper"><span class="carnet-num">01</span><h3>Laure Garboulin</h3><p>Comportementaliste et chuchoteuse équin à Tourves, dans le Var. Mon point de départ&nbsp;: écouter le cheval.</p></div></div>
+              </div>
+              <div class="carnet-item" role="group" aria-roledescription="double page" aria-label="La confiance">
+                <div class="carnet-page" data-side="l"><img src="images/laure-cheval-confiance.webp" alt="Laure Garboulin aux côtés d'un cheval noir en longe" width="680" height="914" loading="lazy" decoding="async" style="object-position:50% 40%"></div>
+                <div class="carnet-page" data-side="r"><div class="carnet-paper"><span class="carnet-num">02</span><h3>La confiance</h3><p>Chaque cheval a son histoire. On commence par faire connaissance, sans rien brusquer.</p></div></div>
+              </div>
+              <div class="carnet-item" role="group" aria-roledescription="double page" aria-label="Le bien-être du cheval">
+                <div class="carnet-page" data-side="l"><img src="images/laure-bien-etre-cheval-carriere.webp" alt="Laure Garboulin et un cheval noir au calme dans une carrière de sable" width="680" height="910" loading="lazy" decoding="async" style="object-position:38% 30%"></div>
+                <div class="carnet-page" data-side="r"><div class="carnet-paper"><span class="carnet-num">03</span><h3>Le bien-être du cheval</h3><p>Observer, comprendre ce qu'il exprime, puis avancer à son rythme.</p></div></div>
+              </div>
+              <div class="carnet-item" role="group" aria-roledescription="double page" aria-label="Le binôme">
+                <div class="carnet-page" data-side="l"><img src="images/binome-cavaliere-cheval-blanc.webp" alt="Une cavalière sur un cheval blanc et Laure Garboulin, bras levés, tout sourire" width="680" height="908" loading="lazy" decoding="async" style="object-position:50% 40%"></div>
+                <div class="carnet-page" data-side="r"><div class="carnet-paper"><span class="carnet-num">04</span><h3>Le binôme</h3><p>Accompagner le cheval, et l'humain qui partage sa vie.</p></div></div>
+              </div>
+              <div class="carnet-item" role="group" aria-roledescription="double page" aria-label="Chez vous, au pré">
+                <div class="carnet-page" data-side="l"><img src="images/laure-cheval-pre-coucher-soleil.webp" alt="Laure Garboulin avec un cheval au pré, dans la lumière du soir" width="680" height="1209" loading="lazy" decoding="async" style="object-position:45% 62%"></div>
+                <div class="carnet-page" data-side="r"><div class="carnet-paper"><span class="carnet-num">05</span><h3>Chez vous, au pré</h3><p>Je me déplace dans le lieu de vie du cheval&nbsp;: à l'écurie, au pré ou en pension.</p></div></div>
+              </div>
+              <div class="carnet-item" role="group" aria-roledescription="double page" aria-label="Avec douceur">
+                <div class="carnet-page" data-side="l"><img src="images/laure-ane-douceur.webp" alt="Laure Garboulin caressant un âne au paddock" width="680" height="951" loading="lazy" decoding="async" style="object-position:50% 40%"></div>
+                <div class="carnet-page" data-side="r"><div class="carnet-paper"><span class="carnet-num">06</span><h3>Avec douceur</h3><p>Sans contrainte ni force&nbsp;: la relation se construit dans le calme.</p></div></div>
+              </div>
+              <div class="carnet-item" role="group" aria-roledescription="double page" aria-label="Et votre cheval ?">
+                <div class="carnet-page" data-side="l"><div class="carnet-paper is-blank"><figure class="carnet-print"><img src="images/laure-cheval-confiance.webp" alt="" width="680" height="914" loading="lazy" decoding="async"><figcaption>à bientôt&nbsp;!</figcaption></figure></div></div>
+                <div class="carnet-page" data-side="r"><div class="carnet-paper"><span class="carnet-num">07</span><h3>Et votre cheval&nbsp;?</h3><p>Racontez-moi sa situation, on en parle simplement.</p><p class="carnet-links"><a href="tel:+33631719153">06&nbsp;31&nbsp;71&nbsp;91&nbsp;53</a><a href="#contact">Écrire un message</a></p></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="carnet-bar">
+          <button type="button" class="carnet-btn" data-carnet-prev aria-label="Page précédente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+          <span class="carnet-count" aria-hidden="true">1 / 7</span>
+          <button type="button" class="carnet-btn" data-carnet-next aria-label="Page suivante"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+        </div>
+        <p class="sr-only" aria-live="polite" data-carnet-live></p>
+      </div>
     </section>
 
     <!-- ============ SITUATIONS ============ -->
@@ -466,7 +522,7 @@
   <footer class="site-footer">
     <div class="footer-grid">
       <div>
-        <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">LG</span><span class="brand-text"><span class="brand-name">Laure Garboulin</span><span class="brand-role">Comportementaliste &amp; chuchoteuse équin</span></span></a>
+        <a class="brand" href="/"><span class="brand-mark" aria-hidden="true"><img src="images/logo-mark.webp" alt="" width="96" height="96"></span><span class="brand-text"><span class="brand-name">Laure Garboulin</span><span class="brand-role">Comportementaliste &amp; chuchoteuse équin</span></span></a>
         <p style="margin-top:1rem">Comportementaliste équin à Tourves (83170). Accompagnement du cheval et de son humain dans le Var, les Bouches-du-Rhône et à distance.</p>
       </div>
       <div>
@@ -497,5 +553,6 @@
   <a class="btn btn-primary call-fab" href="tel:+33631719153" aria-label="Appeler Laure Garboulin au 06 31 71 91 53">Appeler</a>
 
   <script src="main.js" defer></script>
+  <script src="carnet.js" defer></script>
 </body>
 </html>
