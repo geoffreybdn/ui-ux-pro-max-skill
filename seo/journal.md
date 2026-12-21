@@ -26,3 +26,10 @@ Une entrée par jour, la plus récente en haut : date, ce qui a été analysé, 
 ## 2026-12-15 – Carnet photo et logo
 - Nouvelle section « Le carnet de Laure » (#en-images) : 7 doubles pages qui tournent en 3D, avec 6 photos de terrain (texte alternatif descriptif, chargement différé, lisible sans JavaScript).
 - Logo client (deux têtes de cheval en traits géométriques) intégré : en-tête, pied de page, favicon, apple-touch-icon, `logo` du JSON-LD ; portrait de Laure en `image` du schéma Person.
+
+## 2026-12-21 – Tarifs, vidéo, contact par téléphone
+- Nouvelle section « Tarifs » (#tarifs) d'après la grille fournie par Laure : diagnostic 120 €, séance 70 €/60 €, cheval à haut risque 90 €/70 €, transport difficile 120 €, à distance 25 €/appel, 0,40 €/km, stages 80 € et 40 €. Lien « Tarifs » dans le menu des 3 pages.
+- JSON-LD : catalogue d'offres avec prix, priceRange, nouvelle question FAQ « Combien coûte une séance avec un comportementaliste équin ? » (visible + schéma).
+- Nouvelle section vidéo (#video) : montage de progressions en séance, lecteur aux couleurs du site, schéma VideoObject (miniature JPG).
+- Formulaire de contact retiré à la demande de la cliente : contact uniquement par téléphone. Mentions légales mises à jour (aucune donnée collectée par le site).
+- Mots-clés visés : « tarif comportementaliste équin », « prix séance comportementaliste cheval Var », « stage comportement équin Var ».

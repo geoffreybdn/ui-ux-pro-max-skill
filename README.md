@@ -3,10 +3,10 @@
 Site statique (HTML/CSS/JS, sans dépendance) optimisé pour le référencement local.
 
 ## Fichiers
-- `index.html` – accueil : accompagnements, spécialité chargement, méthode, à propos, zone, tarifs, FAQ, contact
+- `index.html` – accueil : accompagnements, spécialité chargement, méthode, à propos, zone, tarifs, FAQ, contact ; `videos/` – vidéo de progressions (MP4 720p)
 - `chargement-difficile-van-cheval.html` – page pilier SEO « cheval qui refuse de monter dans le van »
 - `mentions-legales.html` – mentions légales + RGPD (noindex)
-- `styles.css`, `main.js`, `favicon-48.png`, `favicon-192.png`, `apple-touch-icon.png`, `carnet.js`, `robots.txt`, `sitemap.xml`
+- `styles.css`, `main.js` (menu, animations, lecteur vidéo), `favicon-48.png`, `favicon-192.png`, `apple-touch-icon.png`, `carnet.js`, `robots.txt`, `sitemap.xml`
 
 ## Déjà intégré
 - 197 Montée Vauregrille, 83170 Tourves · tous les jours 9 h – 20 h · EI, SIRET 980 862 072 00017
