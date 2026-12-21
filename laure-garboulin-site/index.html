@@ -52,15 +52,25 @@
         "url": "https://www.lauregarboulin.fr/",
         "image": "https://www.lauregarboulin.fr/images/og-image.jpg",
         "telephone": "+33631719153",
-        "priceRange": "€€",
+        "priceRange": "25 € – 120 €",
         "foundingDate": "2023-10-01",
         "hasMap": "https://www.google.com/maps/search/?api=1&query=197+Mont%C3%A9e+Vauregrille+83170+Tourves",
-        "openingHoursSpecification": [{
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
-          "opens": "09:00",
-          "closes": "20:00"
-        }],
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "09:00",
+            "closes": "20:00"
+          }
+        ],
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "197 Montée Vauregrille",
@@ -69,17 +79,44 @@
           "addressRegion": "Provence-Alpes-Côte d'Azur",
           "addressCountry": "FR"
         },
-        "geo": { "@type": "GeoCoordinates", "latitude": 43.408, "longitude": 5.924 },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 43.408,
+          "longitude": 5.924
+        },
         "areaServed": [
-          { "@type": "AdministrativeArea", "name": "Var" },
-          { "@type": "AdministrativeArea", "name": "Bouches-du-Rhône" },
-          { "@type": "City", "name": "Tourves" },
-          { "@type": "City", "name": "Brignoles" },
-          { "@type": "City", "name": "Saint-Maximin-la-Sainte-Baume" },
-          { "@type": "Country", "name": "France", "description": "Accompagnement à distance par téléphone" }
+          {
+            "@type": "AdministrativeArea",
+            "name": "Var"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Bouches-du-Rhône"
+          },
+          {
+            "@type": "City",
+            "name": "Tourves"
+          },
+          {
+            "@type": "City",
+            "name": "Brignoles"
+          },
+          {
+            "@type": "City",
+            "name": "Saint-Maximin-la-Sainte-Baume"
+          },
+          {
+            "@type": "Country",
+            "name": "France",
+            "description": "Accompagnement à distance par téléphone"
+          }
         ],
-        "sameAs": ["https://www.instagram.com/laurecomportementaliste/"],
-        "founder": { "@id": "https://www.lauregarboulin.fr/#laure" },
+        "sameAs": [
+          "https://www.instagram.com/laurecomportementaliste/"
+        ],
+        "founder": {
+          "@id": "https://www.lauregarboulin.fr/#laure"
+        },
         "knowsAbout": [
           "Comportement équin",
           "Embarquement du cheval",
@@ -90,19 +127,90 @@
         ],
         "hasOfferCatalog": {
           "@type": "OfferCatalog",
-          "name": "Accompagnements",
+          "name": "Tarifs",
           "itemListElement": [
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Aide à l'embarquement en van et camion, sur rendez-vous ou en urgence" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Accompagnement comportemental équin : relation cheval-humain" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Bilan comportemental du cheval" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Manipulations difficiles : pieds, soins, maréchal" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Gestion des peurs et désensibilisation" } },
+            {
+              "@type": "Offer",
+              "price": "120",
+              "priceCurrency": "EUR",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Diagnostic comportemental du cheval"
+              },
+              "description": "Première séance : analyse du comportement et plan d'accompagnement personnalisé"
+            },
+            {
+              "@type": "Offer",
+              "price": "70",
+              "priceCurrency": "EUR",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Séance d'accompagnement comportemental"
+              },
+              "description": "Les 10 premières séances ; 60 € à partir de la 11e séance"
+            },
+            {
+              "@type": "Offer",
+              "price": "90",
+              "priceCurrency": "EUR",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Séance pour cheval dangereux, à haut risque"
+              },
+              "description": "Les 10 premières séances ; 70 € à partir de la 11e séance"
+            },
+            {
+              "@type": "Offer",
+              "price": "120",
+              "priceCurrency": "EUR",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Aide à l'embarquement : transport difficile, van et camion"
+              },
+              "description": "Cheval stressé, peureux ou difficile à charger, sur rendez-vous ou en urgence"
+            },
             {
               "@type": "Offer",
               "price": "25",
               "priceCurrency": "EUR",
-              "description": "Par appel téléphonique, après analyse d'une vidéo du problème",
-              "itemOffered": { "@type": "Service", "name": "Accompagnement comportemental à distance par téléphone" }
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Accompagnement comportemental à distance par téléphone"
+              },
+              "description": "Par appel téléphonique, après analyse d'une vidéo du problème"
+            },
+            {
+              "@type": "Offer",
+              "price": "80",
+              "priceCurrency": "EUR",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Stage à la journée, participant avec son cheval"
+              },
+              "description": "Par personne"
+            },
+            {
+              "@type": "Offer",
+              "price": "40",
+              "priceCurrency": "EUR",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Stage à la journée, spectateur"
+              },
+              "description": "Par personne, sans cheval"
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Frais kilométriques"
+              },
+              "priceSpecification": {
+                "@type": "UnitPriceSpecification",
+                "price": "0.40",
+                "priceCurrency": "EUR",
+                "unitText": "km"
+              }
             }
           ]
         }
@@ -113,8 +221,12 @@
         "name": "Laure Garboulin",
         "jobTitle": "Comportementaliste équin",
         "image": "https://www.lauregarboulin.fr/images/laure-garboulin-portrait-cheval.webp",
-        "worksFor": { "@id": "https://www.lauregarboulin.fr/#business" },
-        "sameAs": ["https://www.instagram.com/laurecomportementaliste/"]
+        "worksFor": {
+          "@id": "https://www.lauregarboulin.fr/#business"
+        },
+        "sameAs": [
+          "https://www.instagram.com/laurecomportementaliste/"
+        ]
       },
       {
         "@type": "WebSite",
@@ -129,39 +241,82 @@
           {
             "@type": "Question",
             "name": "Quand faire appel à un comportementaliste équin ?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Dès qu'un comportement vous inquiète, vous met en danger ou abîme votre relation avec votre cheval : peurs, refus, agressivité, manipulations difficiles, stress, perte de confiance ou embarquement. Plus on intervient tôt, plus les habitudes sont faciles à faire évoluer. En cas de changement soudain de comportement, faites aussi vérifier une éventuelle douleur par votre vétérinaire." }
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Dès qu'un comportement vous inquiète, vous met en danger ou abîme votre relation avec votre cheval : peurs, refus, agressivité, manipulations difficiles, stress, perte de confiance ou embarquement. Plus on intervient tôt, plus les habitudes sont faciles à faire évoluer. En cas de changement soudain de comportement, faites aussi vérifier une éventuelle douleur par votre vétérinaire."
+            }
           },
           {
             "@type": "Question",
             "name": "Pouvez-vous intervenir en urgence pour un cheval qui refuse de monter dans le van ?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Oui. Pour un embarquement difficile dans l'urgence (départ chez le vétérinaire, clinique, déménagement), appelez directement au 06 31 71 91 53. Laure Garboulin intervient sur rendez-vous ou en urgence, même sans séance préalable, autour de Tourves et dans le Var." }
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Oui. Pour un embarquement difficile dans l'urgence (départ chez le vétérinaire, clinique, déménagement), appelez directement au 06 31 71 91 53. Laure Garboulin intervient sur rendez-vous ou en urgence, même sans séance préalable, autour de Tourves et dans le Var."
+            }
           },
           {
             "@type": "Question",
             "name": "Combien de séances faut-il pour qu'un cheval monte dans le van ?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Cela dépend de l'histoire du cheval. Un jeune cheval qui découvre le van progresse souvent en une à trois séances. Un cheval qui a vécu une mauvaise expérience demande généralement un peu plus de temps. Le bilan de la première séance permet de donner une estimation honnête." }
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cela dépend de l'histoire du cheval. Un jeune cheval qui découvre le van progresse souvent en une à trois séances. Un cheval qui a vécu une mauvaise expérience demande généralement un peu plus de temps. Le bilan de la première séance permet de donner une estimation honnête."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Combien coûte une séance avec un comportementaliste équin ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "La première séance est toujours un diagnostic, à 120 €. Les séances suivantes sont à 70 € (60 € à partir de la 11e), 90 € pour un cheval dangereux à haut risque (70 € à partir de la 11e). L'aide au transport difficile est à 120 €, l'accompagnement à distance à 25 € l'appel, les frais kilométriques à 0,40 €/km. Stages à la journée : 80 € avec son cheval, 40 € en spectateur."
+            }
           },
           {
             "@type": "Question",
             "name": "Comment fonctionne l'accompagnement à distance ?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Vous envoyez une vidéo claire du problème, puis nous l'analysons ensemble lors d'un appel téléphonique. Vous recevez des exercices concrets à mettre en pratique, puis un nouvel appel permet de faire le point et d'adapter le travail. Chaque appel est à 25 €. Cet accompagnement ne remplace pas la présence d'un professionnel auprès du cheval." }
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Vous envoyez une vidéo claire du problème, puis nous l'analysons ensemble lors d'un appel téléphonique. Vous recevez des exercices concrets à mettre en pratique, puis un nouvel appel permet de faire le point et d'adapter le travail. Chaque appel est à 25 €. Cet accompagnement ne remplace pas la présence d'un professionnel auprès du cheval."
+            }
           },
           {
             "@type": "Question",
             "name": "Comportementaliste équin ou « chuchoteuse » : quelle différence ?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Les deux mots désignent la même démarche : comprendre pourquoi un cheval réagit comme il le fait, plutôt que de le contraindre. « Comportementaliste équin » décrit le métier ; « chuchoteuse » évoque la manière de travailler, dans le calme et la douceur, en respectant le rythme, les émotions et l'apprentissage du cheval. C'est cette approche que Laure Garboulin propose à Tourves et dans le Var." }
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Les deux mots désignent la même démarche : comprendre pourquoi un cheval réagit comme il le fait, plutôt que de le contraindre. « Comportementaliste équin » décrit le métier ; « chuchoteuse » évoque la manière de travailler, dans le calme et la douceur, en respectant le rythme, les émotions et l'apprentissage du cheval. C'est cette approche que Laure Garboulin propose à Tourves et dans le Var."
+            }
           },
           {
             "@type": "Question",
             "name": "Utilisez-vous la contrainte ou la force ?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Non. Le travail repose sur la compréhension du comportement du cheval, la gestion de la pression et du relâchement, et le renforcement des bonnes réponses. L'objectif est un cheval qui monte calmement et volontairement." }
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Non. Le travail repose sur la compréhension du comportement du cheval, la gestion de la pression et du relâchement, et le renforcement des bonnes réponses. L'objectif est un cheval qui monte calmement et volontairement."
+            }
           },
           {
             "@type": "Question",
             "name": "Dans quelle zone vous déplacez-vous ?",
-            "acceptedAnswer": { "@type": "Answer", "text": "J'interviens à domicile, à l'écurie ou en pension autour de Tourves, dans le Var et les Bouches-du-Rhône : Brignoles, Saint-Maximin-la-Sainte-Baume, Rougiers, Nans-les-Pins, Garéoult, La Roquebrussanne… Partout en France, l'accompagnement à distance par téléphone est possible." }
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "J'interviens à domicile, à l'écurie ou en pension autour de Tourves, dans le Var et les Bouches-du-Rhône : Brignoles, Saint-Maximin-la-Sainte-Baume, Rougiers, Nans-les-Pins, Garéoult, La Roquebrussanne… Partout en France, l'accompagnement à distance par téléphone est possible."
+            }
           }
         ]
+      },
+      {
+        "@type": "VideoObject",
+        "@id": "https://www.lauregarboulin.fr/#video",
+        "name": "Progressions de chevaux accompagnés par Laure Garboulin, comportementaliste équin",
+        "description": "Moments filmés en séance : des chevaux d'abord dispersés ou sur la défensive retrouvent calme, écoute et confiance, avec Laure Garboulin, comportementaliste et chuchoteuse équin à Tourves (Var).",
+        "thumbnailUrl": "https://www.lauregarboulin.fr/images/video-progressions-poster.jpg",
+        "contentUrl": "https://www.lauregarboulin.fr/videos/progressions-chevaux-laure-garboulin.mp4",
+        "uploadDate": "2026-12-21",
+        "duration": "PT1M34S",
+        "inLanguage": "fr-FR",
+        "publisher": {
+          "@id": "https://www.lauregarboulin.fr/#business"
+        }
       }
     ]
   }
@@ -189,7 +344,8 @@
           <li><a href="#prestations">Prestations</a></li>
           <li><a href="chargement-difficile-van-cheval.html">Embarquement</a></li>
           <li><a href="#distance">À distance</a></li>
-          <li><a href="#zone">Zone d'intervention</a></li>
+          <li><a href="#zone">Zone</a></li>
+          <li><a href="#tarifs">Tarifs</a></li>
           <li><a class="nav-cta" href="#contact">Me contacter</a></li>
         </ul>
       </nav>
@@ -293,7 +449,72 @@
           <a class="more" href="#contact">En savoir plus ↗</a>
         </article>
       </div>
-      <p class="small-note">Les prestations, leur durée et leurs tarifs sont définis ensemble après un premier échange (accompagnement à distance&nbsp;: 25&nbsp;€ l'appel). L'accompagnement comportemental ne remplace jamais un avis vétérinaire ni un suivi par un professionnel de santé équine.</p>
+      <p class="small-note">La première séance est toujours un diagnostic&nbsp;; <a href="#tarifs">voir les tarifs</a>. L'accompagnement comportemental ne remplace jamais un avis vétérinaire ni un suivi par un professionnel de santé équine.</p>
+    </section>
+
+    <!-- ============ TARIFS ============ -->
+    <section class="section" id="tarifs" aria-labelledby="tarifs-title">
+      <div class="section-kicker">Tarifs</div>
+      <div class="section-heading">
+        <h2 id="tarifs-title">Des tarifs clairs,<br><em>sans surprise.</em></h2>
+        <p>La première séance est toujours un diagnostic&nbsp;: il me permet d'évaluer votre cheval et de définir avec vous le plan de travail le plus adapté.</p>
+      </div>
+
+      <div class="tarifs">
+        <div class="tarif-card reveal">
+          <h3 class="tarif-card-title">Séances</h3>
+          <ul class="tarif-list">
+            <li class="tarif-row">
+              <div class="tarif-label"><h4>Diagnostic</h4><p>Analyse du comportement et de la situation pour établir un plan d'accompagnement personnalisé.</p></div>
+              <div class="tarif-price"><strong>120&nbsp;€</strong></div>
+            </li>
+            <li class="tarif-row">
+              <div class="tarif-label"><h4>Séance</h4><p>Accompagnement sur mesure pour aider votre cheval à retrouver son équilibre et sa sérénité.</p></div>
+              <div class="tarif-price"><strong>70&nbsp;€</strong><small>les 10 premières séances</small><strong>60&nbsp;€</strong><small>à partir de la 11<sup>e</sup> séance</small></div>
+            </li>
+            <li class="tarif-row is-highlight">
+              <div class="tarif-label"><h4>Chevaux dangereux, à haut risque</h4><p>Intervention renforcée pour les chevaux présentant un risque élevé de dangerosité.</p></div>
+              <div class="tarif-price"><strong>90&nbsp;€</strong><small>les 10 premières séances</small><strong>70&nbsp;€</strong><small>à partir de la 11<sup>e</sup> séance</small></div>
+            </li>
+            <li class="tarif-row">
+              <div class="tarif-label"><h4>Transport difficile</h4><p>Spécialement adapté aux chevaux stressés, peureux ou difficiles à charger.</p></div>
+              <div class="tarif-price"><strong>120&nbsp;€</strong></div>
+            </li>
+            <li class="tarif-row">
+              <div class="tarif-label"><h4>Accompagnement à distance</h4><p>Analyse de votre vidéo et conseils par téléphone.</p></div>
+              <div class="tarif-price"><strong>25&nbsp;€</strong><small>par appel</small></div>
+            </li>
+            <li class="tarif-row">
+              <div class="tarif-label"><h4>Frais kilométriques</h4><p>Déplacement à votre domicile, dans un rayon de proximité ou plus loin selon la demande.</p></div>
+              <div class="tarif-price"><strong>0,40&nbsp;€</strong><small>par km</small></div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="tarif-side">
+          <div class="tarif-card tarif-card-dark reveal">
+            <h3 class="tarif-card-title"><em>Stages</em> à la journée</h3>
+            <ul class="tarif-list">
+              <li class="tarif-row">
+                <div class="tarif-label"><h4>Participant avec son cheval</h4><p>Une journée complète pour approfondir la compréhension de votre cheval et travailler ensemble dans le respect de son rythme et de ses émotions.</p></div>
+                <div class="tarif-price"><strong>80&nbsp;€</strong><small>par personne</small></div>
+              </li>
+              <li class="tarif-row">
+                <div class="tarif-label"><h4>Spectateur</h4><p>Pour assister au stage, observer les séances et enrichir votre expérience autour du comportement équin.</p></div>
+                <div class="tarif-price"><strong>40&nbsp;€</strong><small>par personne, sans cheval</small></div>
+              </li>
+            </ul>
+          </div>
+
+          <aside class="tarif-notice reveal" aria-label="À savoir avant la première séance">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 7v6M12 16.5h.01"/></svg>
+            <div>
+              <p><strong>Avant toute intervention</strong>, il est impératif d'avoir fait vérifier les dents par le dentiste équin, le pied par le maréchal-ferrant et le dos par l'ostéopathe équin.</p>
+              <p class="tarif-notice-quote">La première séance sera toujours un diagnostic.</p>
+            </div>
+          </aside>
+        </div>
+      </div>
     </section>
 
     <!-- ============ CITATION ============ -->
@@ -341,7 +562,7 @@
               </div>
               <div class="carnet-item" role="group" aria-roledescription="double page" aria-label="Et votre cheval ?">
                 <div class="carnet-page" data-side="l"><div class="carnet-paper is-blank"><figure class="carnet-print"><img src="images/laure-cheval-confiance.webp" alt="" width="680" height="914" loading="lazy" decoding="async"><figcaption>à bientôt&nbsp;!</figcaption></figure></div></div>
-                <div class="carnet-page" data-side="r"><div class="carnet-paper"><span class="carnet-num">07</span><h3>Et votre cheval&nbsp;?</h3><p>Racontez-moi sa situation, on en parle simplement.</p><p class="carnet-links"><a href="tel:+33631719153">06&nbsp;31&nbsp;71&nbsp;91&nbsp;53</a><a href="#contact">Écrire un message</a></p></div></div>
+                <div class="carnet-page" data-side="r"><div class="carnet-paper"><span class="carnet-num">07</span><h3>Et votre cheval&nbsp;?</h3><p>Racontez-moi sa situation, on en parle simplement.</p><p class="carnet-links"><a href="tel:+33631719153">06&nbsp;31&nbsp;71&nbsp;91&nbsp;53</a><a href="#tarifs">Voir les tarifs</a></p></div></div>
               </div>
             </div>
           </div>
@@ -352,6 +573,44 @@
           <button type="button" class="carnet-btn" data-carnet-next aria-label="Page suivante"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
         </div>
         <p class="sr-only" aria-live="polite" data-carnet-live></p>
+      </div>
+    </section>
+
+    <!-- ============ VIDÉO ============ -->
+    <section class="section" id="video" aria-labelledby="video-title">
+      <div class="split video-split">
+        <div class="reveal">
+          <div class="section-kicker">En vidéo</div>
+          <h2 id="video-title">Des progrès,<br><em>séance après séance.</em></h2>
+          <p class="large">Quelques moments filmés pendant les séances&nbsp;: des chevaux d'abord dispersés, sur la défensive ou dans l'opposition, qui retrouvent peu à peu calme, écoute et confiance.</p>
+          <p>Chaque cheval avance à son rythme. Le travail se fait sans contrainte ni force, en respectant ses émotions et son apprentissage.</p>
+          <a class="under-link" href="#tarifs">Voir les tarifs <span aria-hidden="true">→</span></a>
+        </div>
+        <figure class="vplayer reveal" data-vplayer>
+          <div class="vplayer-frame">
+            <video src="videos/progressions-chevaux-laure-garboulin.mp4" poster="images/video-progressions-poster.webp" width="720" height="1280" preload="none" playsinline controls aria-label="Progression de chevaux accompagnés par Laure Garboulin, comportementaliste équin"></video>
+            <button class="vplayer-big" type="button" data-vp-big aria-label="Lire la vidéo">
+              <span class="vplayer-big-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+              <span class="vplayer-big-label">Lire la vidéo <span>1&nbsp;min&nbsp;34</span></span>
+            </button>
+            <div class="vplayer-bar" data-vp-bar>
+              <button class="vplayer-btn" type="button" data-vp-play aria-label="Lecture">
+                <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>
+                <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>
+              </button>
+              <input class="vplayer-seek" type="range" min="0" max="94" step="0.1" value="0" data-vp-seek aria-label="Position dans la vidéo">
+              <span class="vplayer-time" data-vp-time>0:00 / 1:34</span>
+              <button class="vplayer-btn" type="button" data-vp-mute aria-label="Couper le son">
+                <svg class="i-sound" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path class="stroke" d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.8 7.8 0 0 1 0 11"/></svg>
+                <svg class="i-muted" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path class="stroke" d="M16 9.5l5 5M21 9.5l-5 5"/></svg>
+              </button>
+              <button class="vplayer-btn" type="button" data-vp-full aria-label="Plein écran">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path class="stroke" d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg>
+              </button>
+            </div>
+          </div>
+          <figcaption>Progressions en séance · Var &amp; Bouches-du-Rhône</figcaption>
+        </figure>
       </div>
     </section>
 
@@ -461,6 +720,10 @@
             <div class="answer"><p>Cela dépend de l'histoire du cheval. Un jeune cheval qui découvre le van progresse souvent en une à trois séances. Un cheval qui a vécu une mauvaise expérience demande généralement un peu plus de temps. Le bilan de la première séance permet de donner une estimation honnête.</p></div>
           </details>
           <details>
+            <summary>Combien coûte une séance avec un comportementaliste équin&nbsp;?</summary>
+            <div class="answer"><p>La première séance est toujours un diagnostic, à 120&nbsp;€. Les séances suivantes sont à 70&nbsp;€ (60&nbsp;€ à partir de la 11<sup>e</sup>), 90&nbsp;€ pour un cheval dangereux à haut risque (70&nbsp;€ à partir de la 11<sup>e</sup>). L'aide au transport difficile est à 120&nbsp;€, l'accompagnement à distance à 25&nbsp;€ l'appel et les frais kilométriques à 0,40&nbsp;€/km. Tous les détails sont dans <a href="#tarifs">la grille des tarifs</a>.</p></div>
+          </details>
+          <details>
             <summary>Comment fonctionne l'accompagnement à distance&nbsp;?</summary>
             <div class="answer"><p>Vous envoyez une vidéo claire du problème, puis nous l'analysons ensemble lors d'un appel téléphonique. Vous recevez des exercices concrets à mettre en pratique, puis un nouvel appel permet de faire le point et d'adapter le travail. Chaque appel est à 25&nbsp;€. Cet accompagnement ne remplace pas la présence d'un professionnel auprès du cheval.</p></div>
           </details>
@@ -484,38 +747,14 @@
       <div class="reveal">
         <div class="section-kicker">Prenons contact</div>
         <h2 id="contact-title">Votre histoire<br>mérite d'être <em>entendue.</em></h2>
-        <p>Une question, une difficulté ou simplement l'envie d'en savoir plus&nbsp;? Racontez-moi votre situation. Nous verrons ensemble quel accompagnement peut vous convenir. Le plus rapide&nbsp;: un appel.</p>
-        <div class="contact-details">
-          <p><span>TÉLÉPHONE</span><a href="tel:+33631719153">06 31 71 91 53</a></p>
-          <p><span>HORAIRES</span>Tous les jours, 9 h – 20 h<br>urgences comprises</p>
-          <p><span>ADRESSE</span><a href="https://www.google.com/maps/search/?api=1&amp;query=197+Mont%C3%A9e+Vauregrille+83170+Tourves" rel="noopener" target="_blank">197 Montée Vauregrille<br>83170 Tourves</a></p>
-          <p><span>SECTEUR</span>Var &amp; Bouches-du-Rhône<br>à distance partout en France</p>
-          <p><span>E-MAIL</span><a href="mailto:contact@lauregarboulin.fr">contact@lauregarboulin.fr</a></p>
-          <p><span>RÉSEAUX</span><a href="https://www.instagram.com/laurecomportementaliste/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/search/top?q=Laure%20Garboulin" rel="noopener" target="_blank">Facebook</a></p>
-        </div>
+        <p>Une question, une difficulté ou simplement l'envie d'en savoir plus&nbsp;? Appelez-moi et racontez-moi votre situation&nbsp;: nous verrons ensemble quel accompagnement peut vous convenir.</p>
       </div>
-      <form class="contact-form reveal" id="contactForm">
-        <label for="name">Votre nom</label>
-        <input id="name" name="name" autocomplete="name" required placeholder="Nom et prénom">
-        <label for="phone">Votre téléphone</label>
-        <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required placeholder="06 …">
-        <label for="email">Votre adresse e-mail</label>
-        <input id="email" name="email" type="email" autocomplete="email" placeholder="vous@exemple.fr">
-        <label for="subject">Le sujet de votre message</label>
-        <select id="subject" name="subject">
-          <option>Bilan comportemental</option>
-          <option>Accompagnement du binôme</option>
-          <option>Écoute &amp; approche sensible</option>
-          <option>Embarquement – urgent</option>
-          <option>Embarquement – non urgent</option>
-          <option>Accompagnement à distance</option>
-          <option>Autre demande</option>
-        </select>
-        <label for="message">Parlez-moi de votre cheval</label>
-        <textarea id="message" name="message" rows="5" required placeholder="Son âge, votre situation, vos questions, votre commune…"></textarea>
-        <button class="btn btn-primary" type="submit">Préparer mon message <span class="arrow" aria-hidden="true">↗</span></button>
-        <p class="form-help">Ce formulaire ouvre votre application e-mail avec votre message prérempli. Pour une urgence, appelez directement le 06 31 71 91 53.</p>
-      </form>
+      <div class="call-card reveal">
+        <span class="call-card-kicker">Par téléphone</span>
+        <a class="call-card-number" href="tel:+33631719153">06&nbsp;31&nbsp;71&nbsp;91&nbsp;53</a>
+        <p>Tous les jours, de 9&nbsp;h à 20&nbsp;h<br>urgences comprises</p>
+        <a class="btn btn-primary" href="tel:+33631719153">Appeler Laure <span class="arrow" aria-hidden="true">↗</span></a>
+      </div>
     </section>
   </main>
 
