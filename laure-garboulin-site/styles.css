@@ -186,6 +186,13 @@ h1 em, h2 em, .hero-title em { font-style: italic; font-weight: 500; color: var(
 .service-card p { font-size: .95rem; line-height: 1.8; margin: 0; }
 .service-card .more { margin-top: auto; padding-top: 1.35rem; align-self: flex-start; font-size: .85rem; font-weight: 600; border-bottom: 1px solid var(--terra); padding-bottom: .3rem; }
 .service-card .more:hover { color: var(--terra-deep); }
+.service-card.wide { grid-column: 1 / -1; display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 0 2rem; }
+.service-card.wide .service-icon { margin: 0; }
+.service-card.wide h3 { margin-bottom: .5rem; }
+.service-card.wide p { max-width: 70ch; }
+.service-card.wide .more { margin: 0; padding-top: 0; white-space: nowrap; }
+@media (min-width: 761px) { .service-card.wide { padding-right: 5rem; } }
+@media (max-width: 760px) { .service-card.wide { display: flex; } .service-card.wide .service-icon { margin: .4rem 0 1.5rem; } .service-card.wide .more { margin-top: 1.35rem; } }
 .service-card.featured { background: var(--choco); border-color: var(--choco); color: var(--creme); }
 .service-card.featured h3 { color: var(--creme); }
 .service-card.featured p { color: var(--beige); }
@@ -268,6 +275,7 @@ h1 em, h2 em, .hero-title em { font-style: italic; font-weight: 500; color: var(
 .tarif-row:first-child { border-top: 0; }
 .tarif-label h4 { font: 500 1.45rem/1.2 var(--serif); margin: 0 0 .35rem; color: var(--choco); }
 .tarif-label p { font-size: .9rem; line-height: 1.65; margin: 0; max-width: 46ch; }
+.tarif-label .tarif-also { margin-top: .55rem; padding-left: .8rem; border-left: 2px solid var(--terra); font-size: .86rem; }
 .tarif-price { display: grid; justify-items: end; text-align: right; row-gap: 0; }
 .tarif-price strong { font: 600 clamp(1.75rem, 2.6vw, 2.1rem)/1.1 var(--serif); color: var(--terra-deep); white-space: nowrap; }
 .tarif-price small { font-size: .74rem; letter-spacing: .02em; line-height: 1.4; margin-bottom: .45rem; white-space: nowrap; }

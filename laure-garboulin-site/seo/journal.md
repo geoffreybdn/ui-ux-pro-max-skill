@@ -33,3 +33,8 @@ Une entrée par jour, la plus récente en haut : date, ce qui a été analysé, 
 - Nouvelle section vidéo (#video) : montage de progressions en séance, lecteur aux couleurs du site, schéma VideoObject (miniature JPG).
 - Formulaire de contact retiré à la demande de la cliente : contact uniquement par téléphone. Mentions légales mises à jour (aucune donnée collectée par le site).
 - Mots-clés visés : « tarif comportementaliste équin », « prix séance comportementaliste cheval Var », « stage comportement équin Var ».
+
+## 2026-12-21 – Débourrage et travail du cheval
+- Nouvelle prestation : débourrage simple, travail à pied ou monté pour chevaux sans problème de comportement (carte 07 pleine largeur, ligne « Séance » des tarifs, même tarif 70 €/60 €).
+- JSON-LD : offre dédiée, knowsAbout, description ; nouvelle question FAQ (visible + schéma).
+- Mots-clés visés : « débourrage cheval Var », « débourrage Tourves », « travail à pied cheval Brignoles », « mise au travail cheval 83 ».
