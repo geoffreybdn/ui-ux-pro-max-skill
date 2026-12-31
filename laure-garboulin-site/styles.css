@@ -42,8 +42,8 @@ svg { flex-shrink: 0; }
 figure { margin: 0; }
 a { color: inherit; text-decoration: none; transition: color .25s ease; }
 p { margin: 0 0 1.15rem; }
-p a, .prose li a, .answer a { color: var(--choco); text-decoration: underline; text-decoration-color: var(--terra); text-decoration-thickness: 1px; text-underline-offset: 4px; }
-p a:hover, .prose li a:hover, .answer a:hover { color: var(--terra-deep); }
+p a, .prose li a, .answer a, .checklist li a { color: var(--choco); text-decoration: underline; text-decoration-color: var(--terra); text-decoration-thickness: 1px; text-underline-offset: 4px; }
+p a:hover, .prose li a:hover, .answer a:hover, .checklist li a:hover { color: var(--terra-deep); }
 strong { font-weight: 600; }
 ::selection { background: var(--beige); color: var(--choco); }
 
@@ -342,6 +342,8 @@ h1 em, h2 em, .hero-title em { font-style: italic; font-weight: 500; color: var(
 .cta-band p + p { margin-top: .8rem; }
 .cta-band p a { color: var(--creme); }
 .cta-band p a:hover { color: var(--terra); }
+.cta-band .btn { background: var(--terra-deep); color: var(--blanc); }
+.cta-band .btn:hover { background: var(--terra); color: var(--choco); }
 
 /* Article (page embarquement, mentions) */
 .prose { max-width: 760px; margin-inline: auto; }
