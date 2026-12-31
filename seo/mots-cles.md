@@ -13,9 +13,9 @@ Fichier tenu à jour par l'agent SEO quotidien. Priorité : 1 = le plus importan
 | 2 | comportementaliste équin Brignoles | / (zone) | à créer (page locale ?) |
 | 2 | comportementaliste équin Saint-Maximin-la-Sainte-Baume | / (zone) | à créer |
 | 2 | comportementaliste équin Bouches-du-Rhône | / (zone) | en place, à renforcer |
-| 2 | cheval qui ne donne pas les pieds | /cheval-ne-donne-pas-les-pieds.html | prête, non publiée (2026-12-31) |
-| 3 | cheval difficile chez le maréchal | /cheval-ne-donne-pas-les-pieds.html | prête, non publiée (2026-12-31) |
-| 3 | cheval qui refuse de lever les pieds / postérieurs | /cheval-ne-donne-pas-les-pieds.html (FAQ) | prête, non publiée (2026-12-31) |
+| 2 | cheval qui ne donne pas les pieds | /cheval-ne-donne-pas-les-pieds.html | publiée (2026-12-31) |
+| 3 | cheval difficile chez le maréchal | /cheval-ne-donne-pas-les-pieds.html | publiée (2026-12-31) |
+| 3 | cheval qui refuse de lever les pieds / postérieurs | /cheval-ne-donne-pas-les-pieds.html (FAQ) | publiée (2026-12-31) |
 | 2 | cheval peureux / désensibilisation cheval | – | à créer |
 | 2 | cheval difficile à attraper au pré | – | à créer |
 | 3 | comportementaliste équin à distance | /#distance | en place |

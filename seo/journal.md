@@ -39,9 +39,10 @@ Une entrée par jour, la plus récente en haut : date, ce qui a été analysé, 
 - JSON-LD : offre dédiée, knowsAbout, description ; nouvelle question FAQ (visible + schéma).
 - Mots-clés visés : « débourrage cheval Var », « débourrage Tourves », « travail à pied cheval Brignoles », « mise au travail cheval 83 ».
 
-## 2026-12-31 – Page « Cheval qui ne donne pas les pieds » (prête, non publiée)
+## 2026-12-31 – Page « Cheval qui ne donne pas les pieds » (publiée)
 - Nouvelle page `cheval-ne-donne-pas-les-pieds.html` : causes, ce qu'il faut observer, erreurs fréquentes, 5 étapes, sécurité, quand se faire aider, 4 questions fréquentes, appel au 06 31 71 91 53, renvoi vers les tarifs (#tarifs). Rappel d'écarter une douleur avec le vétérinaire.
 - JSON-LD : Article, Service, BreadcrumbList, FAQPage (questions identiques au texte visible).
 - Liens internes : accueil (liste « Votre cheval… »), pied de page des 4 pages, lien vers la page embarquement. Ajoutée au sitemap.
 - Mots-clés visés : « cheval qui ne donne pas les pieds », « cheval difficile chez le maréchal », « cheval refuse de lever les pieds postérieurs ».
-- Statut : prête, non publiée. À relire et valider par Laure avant mise en ligne.
+- Statut : validée par Laure et publiée le 2026-12-31.
+- À faire : demander l'indexation de la page dans Google Search Console.
